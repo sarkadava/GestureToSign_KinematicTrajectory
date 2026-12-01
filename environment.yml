@@ -1,4 +1,4 @@
-name: FLESH_tsprocess
+name: TSPROCESS
 channels:
   - defaults
 dependencies:
