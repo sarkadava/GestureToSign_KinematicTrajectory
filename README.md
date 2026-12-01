@@ -6,7 +6,7 @@ This repository stores coding pipeline to process and analyze data associated wi
 
 The pipeline consists of several processing and analysis steps, whereby each step works on the output of the previous step. However, they are build in modular way such that one can implement individual scripts for their own purposes.
 
-You can browse through the pipeline as a [website]([https://sarkadava.github.io/FLESH_Effort/](https://sarkadava.github.io/GestureToSign_KinematicTrajectory/)).
+You can browse through the pipeline as a [website](https://sarkadava.github.io/GestureToSign_KinematicTrajectory/).
 
 The pipeline is divided into the following steps:
 
